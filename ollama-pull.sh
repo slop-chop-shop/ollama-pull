@@ -32,8 +32,6 @@ readonly MIN_SPACE_GB=15
 
 # Global execution collections
 readonly MODELS=(
-# Global execution collections
-readonly MODELS=(
     "codellama:7b"
     "codellama:13b"
     "deepseek-r1:8b"
